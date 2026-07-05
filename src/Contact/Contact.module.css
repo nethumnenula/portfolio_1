@@ -157,6 +157,11 @@
     color: #ff6b00;
     font-size: 1.2rem;
 }
+.contactPhoneIcon{
+    color: #ff6b00;
+    font-size: 1.2rem;
+    transform: rotate(90deg);
+}
 
 .contactItem .infoLabel {
     color: #8a8a8a;

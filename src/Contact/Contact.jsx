@@ -61,7 +61,7 @@ function Contact() {
 
                             <div className={styles.contactItem}>
                                 <div className={styles.iconWrapper}>
-                                    <FaPhone className={styles.contactIcon} />
+                                    <FaPhone className={styles.contactPhoneIcon} />
                                 </div>
                                 <div>
                                     <div className={styles.infoLabel}>PHONE</div>
