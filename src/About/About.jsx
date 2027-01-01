@@ -14,7 +14,7 @@ function About() {
               <img src={profilePic} alt="Nethum Nenula" />
             </div>
             <div className={styles.experienceBadge}>
-              <span className={styles.badgeNumber}>1+</span>
+              <span className={styles.badgeNumber}>2+</span>
               <span className={styles.badgeText}>
                 Years
                 <br />
